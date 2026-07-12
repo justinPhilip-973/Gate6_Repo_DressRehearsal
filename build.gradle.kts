@@ -65,7 +65,6 @@ dependencies {
 
     testImplementation("com.mysql:mysql-connector-j:$mysqlLibVersion")
 
-
     testImplementation("io.rest-assured:rest-assured:$restAssuredVersion")
     testImplementation("io.rest-assured:json-schema-validator:$restAssuredVersion")
 

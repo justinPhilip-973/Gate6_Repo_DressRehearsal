@@ -45,6 +45,8 @@ bin/
 src/test/resources/db
 src/test/java/db
 
+scripts/
+
 AuthService.java
 CartService.java
 OrderService.java
